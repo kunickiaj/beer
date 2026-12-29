@@ -2,7 +2,7 @@ module github.com/kunickiaj/beer
 
 require (
 	github.com/99designs/keyring v1.2.2
-	github.com/andygrunwald/go-jira v1.17.0
+	github.com/andygrunwald/go-jira v1.17.3
 	github.com/go-git/go-git/v5 v5.19.5
 	github.com/mitchellh/go-homedir v1.1.0
 	github.com/pkg/errors v0.9.1
